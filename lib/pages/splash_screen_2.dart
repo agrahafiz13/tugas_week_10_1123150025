@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_radenz/pages/splash_screen_3.dart';
 
 class MySplashScreen2 extends StatelessWidget {
   MySplashScreen2({super.key});
@@ -38,7 +39,7 @@ class MySplashScreen2 extends StatelessWidget {
               ),
             ),
             Text(
-              "Buat Bisa Rehat Santai and Take Your Time",
+              "Buat Bisa Rehat Santai and Take Your Time?",
               style: TextStyle(
                 fontSize: 14.0,
                 color: Colors.green,
@@ -87,6 +88,12 @@ class MySplashScreen2 extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () {
                     // Next Pages
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => MySplashScreen3(),
+                      ),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF4CAF50),
