@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019648464076",
+    "project_id": "myprojectfirebase-ae199",
+    "storage_bucket": "myprojectfirebase-ae199.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019648464076:android:a74b14f02ebc6bf772de69",
+        "android_client_info": {
+          "package_name": "com.example.flutter_radenz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNgXowb3OcYq36l5UX56k-OtACuWOiwrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
