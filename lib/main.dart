@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_radenz/firebase_options.dart';
-import 'pages/login_page.dart';
+import 'package:flutter_radenz/pages/splash_screen_1.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -15,8 +15,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'NIM : 1123150025, Agra Hafiz',
       debugShowCheckedModeBanner: false,
-      home: const MyLogin(),
+      home: MySplashScreen(),
     );
   }
 }

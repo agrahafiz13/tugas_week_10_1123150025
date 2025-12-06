@@ -17,7 +17,6 @@ class _MyLoginState extends State<MyLogin> {
   bool _isLoading = false;
   String? _error;
 
-  // FUNCTION PRIVATE LOGIN
   Future<void> _login() async {
     setState(() {
       _isLoading = true;
@@ -64,6 +63,39 @@ class _MyLoginState extends State<MyLogin> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Center(child: Text("Halaman Login")));
+    return Scaffold(
+      appBar: AppBar(title: const Text("Halaman Login")),
+      body: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            TextField(
+              controller: emailCtrl,
+              decoration: const InputDecoration(labelText: 'Email'),
+            ),
+            const SizedBox(height: 8),
+
+            TextField(
+              controller: passCtrl,
+              decoration: const InputDecoration(labelText: 'Password'),
+              obscureText: true,
+            ),
+            const SizedBox(height: 16),
+
+            if (_error != null)
+              Text(_error!, style: const TextStyle(color: Colors.red)),
+            const SizedBox(height: 16),
+
+            ElevatedButton(
+              onPressed: _isLoading ? null : _login,
+              child: _isLoading
+                  ? const CircularProgressIndicator()
+                  : const Text('Login'),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
