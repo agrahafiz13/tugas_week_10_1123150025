@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_radenz/pages/login_page.dart';
+import 'package:flutter_radenz/pages/splash_lottie.dart';
 
 class MySplashScreen3 extends StatelessWidget {
   MySplashScreen3({super.key});
@@ -87,10 +87,10 @@ class MySplashScreen3 extends StatelessWidget {
                 width: double.infinity,
                 child: ElevatedButton(
                   onPressed: () {
-                    Navigator.pushAndRemoveUntil(
+                    // Next Pages
+                    Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (context) => const MyLogin()),
-                      (Route<dynamic> route) => false,
+                      MaterialPageRoute(builder: (context) => SplashLottie()),
                     );
                   },
                   style: ElevatedButton.styleFrom(
