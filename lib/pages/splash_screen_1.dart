@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_radenz/pages/splash_screen_2.dart';
 
 class MySplashScreen extends StatelessWidget {
   MySplashScreen({super.key});
@@ -19,7 +20,7 @@ class MySplashScreen extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.grey,
                 image: DecorationImage(
-                  image: AssetImage("assets/images/logo.jpg"),
+                  image: AssetImage("assets/images/logo1.jpg"),
                   fit: BoxFit.cover,
                 ),
               ),
@@ -87,6 +88,12 @@ class MySplashScreen extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () {
                     // Next Pages
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => MySplashScreen2(),
+                      ),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF4CAF50),
